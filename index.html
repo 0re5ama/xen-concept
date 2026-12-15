@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xenith Tech Pvt. Ltd. — Creative Direction Exploration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --ink: #111111;
+      --muted: #555555;
+      --blue: #1a7dd7;
+      --line: rgba(17, 17, 17, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 3.5rem);
+      line-height: 1.5;
+    }
+    header {
+      max-width: 1280px;
+      margin: 0 auto 3.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .kicker {
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      font-weight: 300;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      max-width: 40ch;
+    }
+    .grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      padding: 2rem;
+      min-height: 420px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 220ms ease, border-color 220ms ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--ink);
+    }
+    .card-num {
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+    }
+    .card h2 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.85rem;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+    .swatches {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    .swatch {
+      width: 28px;
+      height: 28px;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+    .cta {
+      font-size: 0.85rem;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+    @media (max-width: 960px) {
+      .grid { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <p class="kicker">Xenith Tech Pvt. Ltd. &middot; Kathmandu, Nepal</p>
+      <h1>Three Independent Creative Directions</h1>
+    </div>
+    <p class="meta">
+      Each concept is built from scratch with pure HTML, CSS, vanilla JavaScript, and Lato typography—exploring a distinct visual identity, X-motif, and product narrative.
+    </p>
+  </header>
+
+  <main class="grid">
+    <a class="card" href="concept-a/index.html">
+      <div>
+        <div class="card-num"><span>Concept A</span><span>Swiss / Architectural</span></div>
+        <h2>Editorial Engineering</h2>
+        <p>
+          Asymmetrical Swiss poster grids, warm bone paper surfaces, razor-thin intersecting X-axes, and high-contrast Lato 100/900 typography.
+        </p>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#f4f1ea"></span>
+          <span class="swatch" style="background:#111111"></span>
+          <span class="swatch" style="background:#1a7dd7"></span>
+          <span class="swatch" style="background:#e5e0d5"></span>
+        </div>
+      </div>
+      <span class="cta">Open Concept A &rarr;</span>
+    </a>
+
+    <a class="card" href="concept-b/index.html">
+      <div>
+        <div class="card-num"><span>Concept B</span><span>Algorithmic / Generative</span></div>
+        <h2>Computational Identity</h2>
+        <p>
+          A live mathematical X-Lattice canvas that responds to pointer fields and mutates its geometry as you explore engineering disciplines and products.
+        </p>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#0a0a0c"></span>
+          <span class="swatch" style="background:#f2f2f0"></span>
+          <span class="swatch" style="background:#1a7dd7"></span>
+          <span class="swatch" style="background:#38bdf8"></span>
+        </div>
+      </div>
+      <span class="cta">Open Concept B &rarr;</span>
+    </a>
+
+    <a class="card" href="concept-c/index.html">
+      <div>
+        <div class="card-num"><span>Concept C</span><span>Bold / Studio Brutalism</span></div>
+        <h2>Expressive Digital Studio</h2>
+        <p>
+          Oversized Lato 900 poster typography, monolithic kinetic X-planes, stark black-white-blue-vermilion color blocking, and full-width product storytelling.
+        </p>
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#ffffff"></span>
+          <span class="swatch" style="background:#0b0b0b"></span>
+          <span class="swatch" style="background:#1a7dd7"></span>
+          <span class="swatch" style="background:#e84c2b"></span>
+        </div>
+      </div>
+      <span class="cta">Open Concept C &rarr;</span>
+    </a>
+  </main>
+</body>
+</html>

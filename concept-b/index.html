@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xenith Tech — Concept B: Computational Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Full-Viewport Procedural X-Lattice Artwork -->
+  <canvas id="x-lattice-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a href="../index.html" class="brand" aria-label="Xenith Tech Pvt. Ltd.">
+      <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M7 7.5H12.8L16.2 13.4L19.6 7.5H25L19 16.2L25.2 24.5H19.4L15.8 18.4L12.2 24.5H6.8L13 16L7 7.5Z" fill="#1A7DD7"/>
+      </svg>
+      <span>XENITH TECH</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#thesis">Identity</a>
+      <a href="#matrix">Capabilities</a>
+      <a href="#platforms">Platforms</a>
+      <a href="#contact" class="pill-link">Discuss a Project</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#thesis">Identity</a>
+    <a href="#matrix">Capabilities</a>
+    <a href="#platforms">Platforms</a>
+    <a href="#contact">Discuss a Project</a>
+  </nav>
+
+  <main>
+    <!-- HERO: Living Mathematical X-Lattice + Edge-Anchored Typography -->
+    <section class="hero" aria-labelledby="hero-h1">
+      <div class="hero-top-note">
+        <span>KATHMANDU, NEPAL &middot; EST. 2023</span>
+        <span id="field-readout">X-LATTICE // INTERACTIVE FIELD</span>
+      </div>
+
+      <div class="hero-center">
+        <h1 id="hero-h1">We engineer what’s next.</h1>
+        <p>
+          Custom software, enterprise systems, applied AI, and proprietary digital platforms—crafted with mathematical rigor.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Discuss a Project</a>
+          <a href="#platforms" class="btn-ghost">Explore Platforms</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom-note">
+        <span>Move pointer to perturb field</span>
+        <span>xenith.com.np</span>
+      </div>
+    </section>
+
+    <!-- POSITIONING -->
+    <section class="thesis" id="thesis" aria-labelledby="thesis-h2">
+      <div class="wrap">
+        <span class="index-tag">01 // COMPUTATIONAL PRECISION</span>
+        <h2 id="thesis-h2">
+          Complexity is easy to create. Clarity is engineered.
+        </h2>
+        <p>
+          Xenith Tech builds software around actual operational geometry—turning fragmented manual workflows into cohesive, scalable systems that hold up under real business pressure.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES MATRIX: Selecting a discipline mutates the live X-Lattice -->
+    <section class="matrix" id="matrix" aria-labelledby="matrix-h2">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index-tag">02 // CAPABILITY MATRIX</span>
+          <h2 id="matrix-h2">Select a domain to shift the computational field.</h2>
+        </div>
+
+        <div class="matrix-grid" role="tablist" aria-label="Engineering domains">
+          <button type="button" class="m-cell is-active" role="tab" aria-selected="true" data-mode="software">
+            <span class="m-idx">01</span>
+            <strong>Software Engineering</strong>
+            <span>Custom backends, APIs &amp; scalable core systems.</span>
+          </button>
+          <button type="button" class="m-cell" role="tab" aria-selected="false" data-mode="enterprise">
+            <span class="m-idx">02</span>
+            <strong>Enterprise, ERP &amp; CRM</strong>
+            <span>Operational backbones tailored to your workflows.</span>
+          </button>
+          <button type="button" class="m-cell" role="tab" aria-selected="false" data-mode="ai">
+            <span class="m-idx">03</span>
+            <strong>AI &amp; Automation</strong>
+            <span>Conversational AI, chatbots &amp; workflow intelligence.</span>
+          </button>
+          <button type="button" class="m-cell" role="tab" aria-selected="false" data-mode="webmobile">
+            <span class="m-idx">04</span>
+            <strong>Web &amp; Mobile Apps</strong>
+            <span>Responsive digital products engineered for speed.</span>
+          </button>
+          <button type="button" class="m-cell" role="tab" aria-selected="false" data-mode="iot">
+            <span class="m-idx">05</span>
+            <strong>Connected Systems &amp; IoT</strong>
+            <span>Device telemetry &amp; physical-to-cloud pipelines.</span>
+          </button>
+          <button type="button" class="m-cell" role="tab" aria-selected="false" data-mode="growth">
+            <span class="m-idx">06</span>
+            <strong>Digital Transformation</strong>
+            <span>Digitizing operations &amp; measurable digital growth.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS: Abstract Kinetic Storytelling -->
+    <section class="platforms" id="platforms" aria-labelledby="plat-h2">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index-tag">03 // IN-HOUSE PLATFORMS</span>
+          <h2 id="plat-h2">Two software products engineered by Xenith Tech.</h2>
+        </div>
+
+        <div class="platform-pair">
+          <article class="platform-block">
+            <div class="p-meta">PLATFORM 01 // LOGISTICS</div>
+            <h3>XenLogix</h3>
+            <p>
+              Streamlines delivery operations, shipment tracking, hub sorting, and courier business workflows into a unified operational network.
+            </p>
+            <div class="kinetic-strip" aria-label="XenLogix illustrative flow">
+              <span>INTAKE</span>
+              <span class="k-line"></span>
+              <span>HUB SORT</span>
+              <span class="k-line"></span>
+              <span>DISPATCH</span>
+              <span class="k-line"></span>
+              <span>DELIVERED</span>
+            </div>
+          </article>
+
+          <article class="platform-block">
+            <div class="p-meta">PLATFORM 02 // CONVERSATIONAL AI</div>
+            <h3>XenShop</h3>
+            <p>
+              Automates customer conversations, product discovery, delivery details, and order processing on social messaging—with human handoff when nuance is needed.
+            </p>
+            <div class="kinetic-strip" aria-label="XenShop illustrative flow">
+              <span>INQUIRY</span>
+              <span class="k-line"></span>
+              <span>AI MATCH</span>
+              <span class="k-line"></span>
+              <span>ORDER</span>
+              <span class="k-line"></span>
+              <span>HANDOFF</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-band" id="contact" aria-labelledby="c-h2">
+      <div class="wrap contact-inner">
+        <h2 id="c-h2">Ready to engineer your next system?</h2>
+        <p>Xenith Tech Pvt. Ltd. &middot; Kathmandu, Nepal &middot; Est. 2023</p>
+        <a href="../index.html" class="btn-primary">Return to Concept Switcher</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

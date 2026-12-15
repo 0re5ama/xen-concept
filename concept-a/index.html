@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xenith Tech — Concept A: Editorial Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <a href="../index.html" class="brand" aria-label="Xenith Tech Pvt. Ltd.">
+      <svg class="logo-mark" width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M7 7.5H12.8L16.2 13.4L19.6 7.5H25L19 16.2L25.2 24.5H19.4L15.8 18.4L12.2 24.5H6.8L13 16L7 7.5Z" fill="#1A7DD7"/>
+      </svg>
+      <span class="brand-name">Xenith Tech</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#positioning">Thesis</a>
+      <a href="#services">Disciplines</a>
+      <a href="#products">Platforms</a>
+      <a href="#contact" class="nav-cta">Start a Conversation</a>
+    </nav>
+
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">Menu</button>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" hidden>
+    <a href="#positioning">01 &mdash; Thesis</a>
+    <a href="#services">02 &mdash; Disciplines</a>
+    <a href="#products">03 &mdash; Platforms</a>
+    <a href="#contact">04 &mdash; Start a Conversation</a>
+  </nav>
+
+  <main>
+    <!-- HERO: Asymmetrical Swiss Poster + Intersecting X-Axes -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="x-axis-field" aria-hidden="true">
+        <svg class="x-axis-svg" id="x-axis-svg" viewBox="0 0 1000 700" preserveAspectRatio="none">
+          <line class="axis-a" x1="180" y1="0" x2="880" y2="700" stroke="#1A7DD7" stroke-width="1.5"/>
+          <line class="axis-b" x1="880" y1="0" x2="180" y2="700" stroke="#111111" stroke-opacity="0.22" stroke-width="1"/>
+          <circle cx="530" cy="350" r="6" fill="#1A7DD7"/>
+          <circle cx="530" cy="350" r="54" fill="none" stroke="#111111" stroke-opacity="0.14" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-meta-top">
+          <span>Kathmandu, Nepal</span>
+          <span>Est. 2023</span>
+          <span>xenith.com.np</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">
+          Software built with<br>
+          <em>architectural</em> permanence.
+        </h1>
+
+        <div class="hero-bottom-left">
+          <p>
+            Xenith Tech Pvt. Ltd. engineers custom software, enterprise systems, AI automation, and proprietary digital platforms for businesses with demanding operations.
+          </p>
+          <div class="hero-links">
+            <a href="#contact" class="btn-solid">Discuss a Project</a>
+            <a href="#products" class="btn-text">Inspect Platforms &darr;</a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-right" aria-label="Core focus">
+          <div class="index-note">
+            <strong>01</strong>
+            <span>Custom Systems &amp; ERP / CRM</span>
+          </div>
+          <div class="index-note">
+            <strong>02</strong>
+            <span>Applied AI &amp; Automation</span>
+          </div>
+          <div class="index-note">
+            <strong>03</strong>
+            <span>XenLogix &amp; XenShop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POSITIONING: Offset Editorial Thesis -->
+    <section class="positioning" id="positioning" aria-labelledby="pos-title">
+      <div class="grid-rule">
+        <div class="col-label">
+          <span class="eyebrow">01 / Thesis</span>
+        </div>
+        <div class="col-main">
+          <h2 id="pos-title" class="editorial-statement">
+            Most software is assembled to launch. We engineer systems designed to endure operational weight.
+          </h2>
+          <p class="editorial-sub">
+            Before a single line of code is written, we map how your organization moves—where data stalls, where manual workarounds accumulate, and what architecture will still make sense five years from now.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW: Interactive Typographic Specimen Index -->
+    <section class="services" id="services" aria-labelledby="svc-title">
+      <div class="section-bar">
+        <span class="eyebrow">02 / Disciplines</span>
+        <h2 id="svc-title">Six areas of engineering practice.</h2>
+      </div>
+
+      <div class="discipline-list" id="discipline-list">
+        <article class="discipline-item is-open">
+          <button type="button" class="discipline-trigger" aria-expanded="true">
+            <span class="d-num">01</span>
+            <span class="d-name">Custom Software Engineering</span>
+            <span class="d-toggle" aria-hidden="true">&minus;</span>
+          </button>
+          <div class="discipline-body">
+            <p>Bespoke backends, APIs, and distributed applications built when off-the-shelf tools restrict how your business works.</p>
+            <span class="d-scope">Backend Architecture &middot; Integrations &middot; Legacy Modernization</span>
+          </div>
+        </article>
+
+        <article class="discipline-item">
+          <button type="button" class="discipline-trigger" aria-expanded="false">
+            <span class="d-num">02</span>
+            <span class="d-name">Enterprise Systems, ERP &amp; CRM</span>
+            <span class="d-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="discipline-body" hidden>
+            <p>Tailored resource planning, customer management, and logistics workflows aligned with your exact operational rules.</p>
+            <span class="d-scope">ERP &middot; CRM &middot; Multi-Branch Operations &middot; Logistics Systems</span>
+          </div>
+        </article>
+
+        <article class="discipline-item">
+          <button type="button" class="discipline-trigger" aria-expanded="false">
+            <span class="d-num">03</span>
+            <span class="d-name">Artificial Intelligence &amp; Automation</span>
+            <span class="d-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="discipline-body" hidden>
+            <p>Conversational AI, intelligent chatbots, and workflow automation embedded directly into customer and back-office operations.</p>
+            <span class="d-scope">Conversational AI &middot; Chatbots &middot; Process Automation</span>
+          </div>
+        </article>
+
+        <article class="discipline-item">
+          <button type="button" class="discipline-trigger" aria-expanded="false">
+            <span class="d-num">04</span>
+            <span class="d-name">Web &amp; Mobile Applications</span>
+            <span class="d-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="discipline-body" hidden>
+            <p>Fast, disciplined web platforms and cross-platform mobile applications engineered for clarity and daily reliability.</p>
+            <span class="d-scope">Web Applications &middot; Corporate Platforms &middot; Mobile Apps</span>
+          </div>
+        </article>
+
+        <article class="discipline-item">
+          <button type="button" class="discipline-trigger" aria-expanded="false">
+            <span class="d-num">05</span>
+            <span class="d-name">Internet of Things (IoT)</span>
+            <span class="d-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="discipline-body" hidden>
+            <p>Hardware-to-cloud telemetry, facility monitoring, and connected field workflows that unify physical and digital operations.</p>
+            <span class="d-scope">Telemetry Pipelines &middot; Asset Tracking &middot; Edge Integration</span>
+          </div>
+        </article>
+
+        <article class="discipline-item">
+          <button type="button" class="discipline-trigger" aria-expanded="false">
+            <span class="d-num">06</span>
+            <span class="d-name">Digital Marketing &amp; Transformation</span>
+            <span class="d-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="discipline-body" hidden>
+            <p>Connecting digital infrastructure to measurable market demand through technical SEO, analytics, and workflow digitization.</p>
+            <span class="d-scope">Digital Transformation &middot; Conversion Architecture &middot; Growth</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRODUCT SHOWCASE PREVIEW: Editorial Monograph Spreads -->
+    <section class="products" id="products" aria-labelledby="prod-title">
+      <div class="section-bar">
+        <span class="eyebrow">03 / Proprietary Platforms</span>
+        <h2 id="prod-title">Engineered in-house. Built for real volume.</h2>
+      </div>
+
+      <!-- XenLogix Spread -->
+      <article class="product-spread">
+        <div class="spread-left">
+          <span class="spread-num">Platform I</span>
+          <h3>XenLogix</h3>
+          <p class="spread-desc">
+            A logistics and courier management platform that structures shipment tracking, hub sorting, delivery dispatch, and business reconciliation into one clear operational rhythm.
+          </p>
+        </div>
+
+        <div class="spread-right">
+          <div class="editorial-schematic">
+            <div class="schematic-head">
+              <span>Illustrative Route Sequence</span>
+              <div class="schematic-tabs" role="tablist" aria-label="XenLogix workflow stages">
+                <button type="button" class="s-tab is-active" data-xlx="0">Manifest</button>
+                <button type="button" class="s-tab" data-xlx="1">Hub Sort</button>
+                <button type="button" class="s-tab" data-xlx="2">Delivery</button>
+              </div>
+            </div>
+            <div class="schematic-stage" id="xlx-stage" aria-live="polite">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- XenShop Spread -->
+      <article class="product-spread">
+        <div class="spread-left">
+          <span class="spread-num">Platform II</span>
+          <h3>XenShop</h3>
+          <p class="spread-desc">
+            An AI-powered conversational commerce platform that automates product discovery, delivery verification, and order processing across social messaging—with seamless handoff to human staff.
+          </p>
+        </div>
+
+        <div class="spread-right">
+          <div class="editorial-schematic">
+            <div class="schematic-head">
+              <span>Illustrative Commerce Flow</span>
+              <div class="schematic-tabs" role="tablist" aria-label="XenShop conversation stages">
+                <button type="button" class="s-tab is-active" data-xsh="0">Discovery</button>
+                <button type="button" class="s-tab" data-xsh="1">Order</button>
+                <button type="button" class="s-tab" data-xsh="2">Handoff</button>
+              </div>
+            </div>
+            <div class="schematic-stage" id="xsh-stage" aria-live="polite">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- CLOSING CONVERSATION BAND -->
+    <section class="closing" id="contact" aria-labelledby="close-title">
+      <div class="closing-inner">
+        <span class="eyebrow">04 / Initiate</span>
+        <h2 id="close-title">Great software starts with a direct conversation.</h2>
+        <p>Xenith Tech Pvt. Ltd. &middot; Kathmandu, Nepal &middot; xenith.com.np</p>
+        <a href="../index.html" class="btn-solid">Return to Concept Switcher</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

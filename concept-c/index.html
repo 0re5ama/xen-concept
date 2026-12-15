@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xenith Tech — Concept C: Expressive Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="studio-bar">
+    <a href="../index.html" class="brand" aria-label="Xenith Tech Pvt. Ltd.">
+      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M7 7.5H12.8L16.2 13.4L19.6 7.5H25L19 16.2L25.2 24.5H19.4L15.8 18.4L12.2 24.5H6.8L13 16L7 7.5Z" fill="#1A7DD7"/>
+      </svg>
+      <span>XENITH</span>
+    </a>
+
+    <nav class="studio-nav" aria-label="Primary">
+      <a href="#manifesto">Position</a>
+      <a href="#bands">Capabilities</a>
+      <a href="#posters">Products</a>
+      <a href="#contact" class="bar-cta">Discuss a Project</a>
+    </nav>
+
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+  </header>
+
+  <nav class="mobile-drawer" id="mobile-drawer" hidden>
+    <a href="#manifesto">Position</a>
+    <a href="#bands">Capabilities</a>
+    <a href="#posters">Products</a>
+    <a href="#contact">Discuss a Project</a>
+  </nav>
+
+  <main>
+    <!-- HERO: Monolithic Poster + Kinetic X-Sculpture -->
+    <section class="poster-hero" aria-labelledby="poster-title">
+      <div class="poster-left">
+        <p class="stamp">KATHMANDU &middot; EST. 2023</p>
+        <h1 id="poster-title">
+          WE<br>
+          ENGINEER<br>
+          <span class="accent-blue">WHAT’S NEXT.</span>
+        </h1>
+        <p class="poster-sub">
+          Custom software, enterprise systems, applied AI, and proprietary platforms built by Xenith Tech Pvt. Ltd.
+        </p>
+        <div class="poster-actions">
+          <a href="#contact" class="btn-black">Discuss a Project</a>
+          <a href="#posters" class="btn-outline">See Our Products</a>
+        </div>
+      </div>
+
+      <div class="poster-right" id="x-sculpture-stage" aria-hidden="true">
+        <div class="x-monolith" id="x-monolith">
+          <div class="x-bar bar-1"></div>
+          <div class="x-bar bar-2"></div>
+        </div>
+        <span class="sculpture-caption">XENITH TECH PVT. LTD. // KATHMANDU</span>
+      </div>
+    </section>
+
+    <!-- FULL-BLEED MANIFESTO -->
+    <section class="manifesto" id="manifesto" aria-labelledby="man-title">
+      <h2 id="man-title">
+        No generic templates. No fragile shortcuts. We build <span class="accent-blue">operational software</span> that businesses run on every day.
+      </h2>
+    </section>
+
+    <!-- SERVICES: Full-Width High-Contrast Kinetic Bands -->
+    <section class="bands" id="bands" aria-labelledby="bands-title">
+      <div class="bands-head">
+        <h2 id="bands-title">CAPABILITIES</h2>
+        <span>06 CORE DISCIPLINES</span>
+      </div>
+
+      <div class="band-stack">
+        <div class="band-row">
+          <span class="b-num">01</span>
+          <h3>Custom Software Engineering</h3>
+          <p>Bespoke backends, APIs &amp; scalable digital systems.</p>
+        </div>
+        <div class="band-row">
+          <span class="b-num">02</span>
+          <h3>Enterprise, ERP &amp; CRM</h3>
+          <p>Tailored business operations &amp; logistics platforms.</p>
+        </div>
+        <div class="band-row">
+          <span class="b-num">03</span>
+          <h3>AI &amp; Conversational Automation</h3>
+          <p>Intelligent chatbots &amp; automated customer workflows.</p>
+        </div>
+        <div class="band-row">
+          <span class="b-num">04</span>
+          <h3>Web &amp; Mobile Applications</h3>
+          <p>High-speed web portals &amp; cross-platform mobile apps.</p>
+        </div>
+        <div class="band-row">
+          <span class="b-num">05</span>
+          <h3>Connected Systems &amp; IoT</h3>
+          <p>Device telemetry &amp; hardware-integrated cloud software.</p>
+        </div>
+        <div class="band-row">
+          <span class="b-num">06</span>
+          <h3>Digital Growth &amp; Transformation</h3>
+          <p>Workflow digitization &amp; measurable digital marketing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS: Bold Full-Width Color-Blocked Posters -->
+    <section class="posters" id="posters" aria-labelledby="posters-h2">
+      <h2 id="posters-h2" class="sr-only">Proprietary Products</h2>
+
+      <!-- XenLogix Poster (Brand Blue) -->
+      <article class="product-poster poster-blue">
+        <div class="pp-top">
+          <span>PROPRIETARY PLATFORM 01</span>
+          <span>LOGISTICS &amp; COURIER</span>
+        </div>
+        <div class="pp-body">
+          <h3>XENLOGIX</h3>
+          <p>
+            End-to-end delivery operations, shipment tracking, hub sorting, and courier business workflows—engineered for complete operational visibility.
+          </p>
+        </div>
+        <div class="pp-ticker">
+          <span>SHIPMENT TRACKING</span>
+          <span>&times;</span>
+          <span>DISPATCH ROUTING</span>
+          <span>&times;</span>
+          <span>COD SETTLEMENT</span>
+        </div>
+      </article>
+
+      <!-- XenShop Poster (Pitch Black + Vermilion) -->
+      <article class="product-poster poster-dark">
+        <div class="pp-top">
+          <span>PROPRIETARY PLATFORM 02</span>
+          <span class="accent-vermilion">CONVERSATIONAL COMMERCE</span>
+        </div>
+        <div class="pp-body">
+          <h3>XENSHOP</h3>
+          <p>
+            AI-powered conversational commerce that turns social messaging chats into product discovery, delivery verification, and automated orders—with instant human handoff.
+          </p>
+        </div>
+        <div class="pp-ticker">
+          <span>PRODUCT DISCOVERY</span>
+          <span class="accent-vermilion">&times;</span>
+          <span>AUTOMATED ORDERS</span>
+          <span class="accent-vermilion">&times;</span>
+          <span>HUMAN HANDOFF</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="studio-close" id="contact" aria-labelledby="sc-title">
+      <h2 id="sc-title">LET’S BUILD SOMETHING SUBSTANTIAL.</h2>
+      <div class="close-bar">
+        <span>Xenith Tech Pvt. Ltd. &middot; Kathmandu, Nepal &middot; xenith.com.np</span>
+        <a href="../index.html" class="btn-black">Return to Concept Switcher</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
