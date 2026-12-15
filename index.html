@@ -3,185 +3,958 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Xenith Tech Pvt. Ltd. — Creative Direction Exploration</title>
+  <title>Xenith Tech Pvt. Ltd. — Software Engineering &amp; Proprietary Platforms</title>
+  <meta name="description" content="Xenith Tech Pvt. Ltd. is a Kathmandu-based software engineering studio building custom operational software, enterprise ERP/CRM systems, applied AI automation, and proprietary platforms XenLogix and XenShop.">
+  <meta name="theme-color" content="#f5f3ee">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #f4f1ea;
-      --ink: #111111;
-      --muted: #555555;
-      --blue: #1a7dd7;
-      --line: rgba(17, 17, 17, 0.14);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Lato', sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      min-height: 100vh;
-      padding: clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 3.5rem);
-      line-height: 1.5;
-    }
-    header {
-      max-width: 1280px;
-      margin: 0 auto 3.5rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid var(--line);
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 1.5rem;
-    }
-    .kicker {
-      font-size: 0.75rem;
-      font-weight: 900;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--blue);
-      margin-bottom: 0.75rem;
-    }
-    h1 {
-      font-size: clamp(2rem, 4vw, 3.25rem);
-      font-weight: 300;
-      letter-spacing: -0.03em;
-      line-height: 1.08;
-    }
-    .meta {
-      font-size: 0.9rem;
-      color: var(--muted);
-      max-width: 40ch;
-    }
-    .grid {
-      max-width: 1280px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
-    .card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      border: 1px solid var(--line);
-      background: #ffffff;
-      padding: 2rem;
-      min-height: 420px;
-      text-decoration: none;
-      color: inherit;
-      transition: transform 220ms ease, border-color 220ms ease;
-    }
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--ink);
-    }
-    .card-num {
-      font-size: 0.75rem;
-      font-weight: 900;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-      display: flex;
-      justify-content: space-between;
-    }
-    .card h2 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      letter-spacing: -0.025em;
-      margin-bottom: 0.85rem;
-    }
-    .card p {
-      font-size: 0.95rem;
-      color: var(--muted);
-      margin-bottom: 1.5rem;
-    }
-    .swatches {
-      display: flex;
-      gap: 0.5rem;
-      margin-bottom: 2rem;
-    }
-    .swatch {
-      width: 28px;
-      height: 28px;
-      border: 1px solid rgba(0, 0, 0, 0.15);
-    }
-    .cta {
-      font-size: 0.85rem;
-      font-weight: 900;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--blue);
-    }
-    @media (max-width: 960px) {
-      .grid { grid-template-columns: 1fr; }
-      .card { min-height: auto; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <div>
-      <p class="kicker">Xenith Tech Pvt. Ltd. &middot; Kathmandu, Nepal</p>
-      <h1>Three Independent Creative Directions</h1>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- STICKY EDITORIAL HEADER (Booxall paper surface + 1px warm rule) -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Xenith Tech Pvt. Ltd. — Home">
+        <img
+          src="assets/xenith-logo.png"
+          alt="Xenith Tech"
+          width="116"
+          height="34"
+          class="brand-logo"
+          decoding="async"
+        >
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#products">Products</a>
+        <a href="#practice">Engineering</a>
+        <a href="#about">Studio</a>
+        <a href="#contact" class="nav-cta">Discuss a Project</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-btn"
+        id="menu-btn"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Open navigation menu"
+      >
+        <span class="menu-btn-label">Menu</span>
+        <span class="menu-btn-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
     </div>
-    <p class="meta">
-      Each concept is built from scratch with pure HTML, CSS, vanilla JavaScript, and Lato typography—exploring a distinct visual identity, X-motif, and product narrative.
-    </p>
   </header>
 
-  <main class="grid">
-    <a class="card" href="concept-a/index.html">
-      <div>
-        <div class="card-num"><span>Concept A</span><span>Swiss / Architectural</span></div>
-        <h2>Editorial Engineering</h2>
-        <p>
-          Asymmetrical Swiss poster grids, warm bone paper surfaces, razor-thin intersecting X-axes, and high-contrast Lato 100/900 typography.
-        </p>
-        <div class="swatches" aria-hidden="true">
-          <span class="swatch" style="background:#f4f1ea"></span>
-          <span class="swatch" style="background:#111111"></span>
-          <span class="swatch" style="background:#1a7dd7"></span>
-          <span class="swatch" style="background:#e5e0d5"></span>
-        </div>
+  <!-- MOBILE DRAWER (Carbon paper overlay) -->
+  <nav class="mobile-drawer paper-dark" id="mobile-drawer" aria-label="Mobile navigation" hidden>
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-links">
+        <a href="#manifesto"><span>01</span> Positioning</a>
+        <a href="#capabilities"><span>02</span> Capabilities</a>
+        <a href="#products"><span>03</span> Products</a>
+        <a href="#practice"><span>04</span> Engineering Practice</a>
+        <a href="#about"><span>05</span> About Xenith</a>
+        <a href="#contact"><span>06</span> Discuss a Project</a>
       </div>
-      <span class="cta">Open Concept A &rarr;</span>
-    </a>
+      <div class="mobile-drawer-meta">
+        <span>Mid Baneshwor, Kathmandu &middot; Est. 2023</span>
+        <a href="mailto:info@xenith.com.np">info@xenith.com.np</a>
+      </div>
+    </div>
+  </nav>
 
-    <a class="card" href="concept-b/index.html">
-      <div>
-        <div class="card-num"><span>Concept B</span><span>Algorithmic / Generative</span></div>
-        <h2>Computational Identity</h2>
-        <p>
-          A live mathematical X-Lattice canvas that responds to pointer fields and mutates its geometry as you explore engineering disciplines and products.
-        </p>
-        <div class="swatches" aria-hidden="true">
-          <span class="swatch" style="background:#0a0a0c"></span>
-          <span class="swatch" style="background:#f2f2f0"></span>
-          <span class="swatch" style="background:#1a7dd7"></span>
-          <span class="swatch" style="background:#38bdf8"></span>
+  <main id="main-content">
+    <!-- 01. HERO: Poster Composition + Layered Cut-Paper Xenith X Sculpture -->
+    <section class="poster-hero" id="top" aria-labelledby="hero-title">
+      <div class="poster-left">
+        <div class="hero-top-meta">
+          <span class="stamp">Kathmandu, Nepal &middot; Est. 2023</span>
+          <span class="stamp-domain">xenith.com.np</span>
         </div>
-      </div>
-      <span class="cta">Open Concept B &rarr;</span>
-    </a>
 
-    <a class="card" href="concept-c/index.html">
-      <div>
-        <div class="card-num"><span>Concept C</span><span>Bold / Studio Brutalism</span></div>
-        <h2>Expressive Digital Studio</h2>
-        <p>
-          Oversized Lato 900 poster typography, monolithic kinetic X-planes, stark black-white-blue-vermilion color blocking, and full-width product storytelling.
-        </p>
-        <div class="swatches" aria-hidden="true">
-          <span class="swatch" style="background:#ffffff"></span>
-          <span class="swatch" style="background:#0b0b0b"></span>
-          <span class="swatch" style="background:#1a7dd7"></span>
-          <span class="swatch" style="background:#e84c2b"></span>
+        <div class="hero-headline-block">
+          <h1 id="hero-title">
+            <span class="h-line">WE</span>
+            <span class="h-line">ENGINEER</span>
+            <span class="h-line accent-blue">WHAT’S NEXT.</span>
+          </h1>
+          <p class="poster-sub">
+            Custom software, enterprise systems, applied AI, and proprietary platforms built by <strong>Xenith Tech Pvt. Ltd.</strong> for organizations with demanding daily operations.
+          </p>
+          <div class="poster-actions">
+            <a href="#contact" class="btn btn-ink">Discuss a Project</a>
+            <a href="#products" class="btn btn-paper">Explore Products</a>
+          </div>
+        </div>
+
+        <div class="hero-index-strip" aria-label="Core studio focus">
+          <div class="hero-index-item">
+            <span class="idx-num">I</span>
+            <span>Bespoke Systems &amp; ERP</span>
+          </div>
+          <div class="hero-index-item">
+            <span class="idx-num">II</span>
+            <span>Applied AI &amp; Automation</span>
+          </div>
+          <div class="hero-index-item">
+            <span class="idx-num">III</span>
+            <span>XenLogix &amp; XenShop</span>
+          </div>
         </div>
       </div>
-      <span class="cta">Open Concept C &rarr;</span>
-    </a>
+
+      <!-- Layered Cut-Paper & Screen-Printed Architectural X Sculpture -->
+      <div class="poster-right" id="x-sculpture-stage" aria-hidden="true">
+        <div class="stage-registration">
+          <span class="reg-mark reg-tl">+</span>
+          <span class="reg-mark reg-tr">+</span>
+          <span class="reg-mark reg-bl">+</span>
+          <span class="reg-mark reg-br">+</span>
+          <span class="reg-coord">27°42′N &middot; 85°20′E</span>
+        </div>
+
+        <div class="x-sculpture" id="x-sculpture">
+          <!-- Plane 0: Printed architectural registration lines -->
+          <svg class="x-layer layer-grid" data-depth="0.2" viewBox="0 0 420 420" fill="none">
+            <line x1="210" y1="16" x2="210" y2="404" stroke="#5A5650" stroke-opacity="0.22" stroke-width="1"/>
+            <line x1="16" y1="210" x2="404" y2="210" stroke="#5A5650" stroke-opacity="0.22" stroke-width="1"/>
+            <circle cx="210" cy="210" r="146" stroke="#5A5650" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="3 5"/>
+            <circle cx="210" cy="210" r="88" stroke="#1A7DD7" stroke-opacity="0.22" stroke-width="1"/>
+            <line x1="70" y1="350" x2="350" y2="70" stroke="#4B3F34" stroke-opacity="0.16" stroke-width="1"/>
+            <line x1="70" y1="70" x2="350" y2="350" stroke="#4B3F34" stroke-opacity="0.16" stroke-width="1"/>
+          </svg>
+
+          <!-- Plane 1: Cut warm-parchment backing plate -->
+          <div class="x-layer layer-sheet" data-depth="0.45">
+            <svg viewBox="0 0 420 420" fill="none">
+              <defs>
+                <filter id="paper-shadow-sheet" x="-12%" y="-12%" width="130%" height="130%">
+                  <feDropShadow dx="4" dy="6" stdDeviation="6" flood-color="#2B231B" flood-opacity="0.11"/>
+                </filter>
+                <pattern id="soft-grain-pat" patternUnits="userSpaceOnUse" width="260" height="260">
+                  <image href="assets/booxall-soft-paper.jpg" width="260" height="260" opacity="0.65"/>
+                </pattern>
+              </defs>
+              <polygon points="108,82 342,102 318,342 86,318" fill="#E3DCD0" stroke="#B6ACA0" stroke-width="1" filter="url(#paper-shadow-sheet)"/>
+              <polygon points="108,82 342,102 318,342 86,318" fill="url(#soft-grain-pat)" opacity="0.55"/>
+            </svg>
+          </div>
+
+          <!-- Plane 2: Brand-Blue screen-printed orbital X blade -->
+          <div class="x-layer layer-blue" data-depth="0.85">
+            <svg viewBox="0 0 420 420" fill="none">
+              <defs>
+                <filter id="paper-shadow-blue" x="-15%" y="-15%" width="140%" height="140%">
+                  <feDropShadow dx="7" dy="11" stdDeviation="9" flood-color="#221C16" flood-opacity="0.19"/>
+                </filter>
+                <pattern id="blue-grain-pat" patternUnits="userSpaceOnUse" width="240" height="240">
+                  <image href="assets/booxall-soft-paper.jpg" width="240" height="240"/>
+                </pattern>
+              </defs>
+              <!-- Sweeping descending orbital blade echoing Xenith's X geometry -->
+              <path
+                d="M66 106 C132 114, 198 156, 250 220 C282 260, 312 304, 336 352 L256 352 C232 308, 206 270, 174 234 C136 190, 98 152, 66 124 Z"
+                fill="#1A7DD7"
+                filter="url(#paper-shadow-blue)"
+              />
+              <path
+                d="M66 106 C132 114, 198 156, 250 220 C282 260, 312 304, 336 352 L256 352 C232 308, 206 270, 174 234 C136 190, 98 152, 66 124 Z"
+                fill="url(#blue-grain-pat)"
+                style="mix-blend-mode: multiply"
+                opacity="0.32"
+              />
+              <!-- Delicate printed registration hairline inside blue cut -->
+              <path
+                d="M112 138 C166 164, 214 210, 268 292"
+                stroke="#F5F3EE"
+                stroke-opacity="0.42"
+                stroke-width="1"
+              />
+            </svg>
+          </div>
+
+          <!-- Plane 3: Carbon-ink cut-paper ascending orbital blade + 4-point Zenith star -->
+          <div class="x-layer layer-carbon" data-depth="1.35">
+            <svg viewBox="0 0 420 420" fill="none">
+              <defs>
+                <filter id="paper-shadow-carbon" x="-15%" y="-15%" width="140%" height="140%">
+                  <feDropShadow dx="10" dy="14" stdDeviation="11" flood-color="#14110E" flood-opacity="0.28"/>
+                </filter>
+                <pattern id="carbon-grain-pat" patternUnits="userSpaceOnUse" width="240" height="240">
+                  <image href="assets/booxall-dark-paper.jpg" width="240" height="240" opacity="0.82"/>
+                </pattern>
+              </defs>
+              <!-- Ascending carbon cut-paper arc crossing cleanly over blue -->
+              <path
+                d="M358 64 C284 86, 216 142, 162 222 C132 266, 108 310, 90 356 L168 356 C192 296, 228 232, 274 172 C304 134, 332 100, 358 64 Z"
+                fill="#1B1A18"
+                filter="url(#paper-shadow-carbon)"
+              />
+              <path
+                d="M358 64 C284 86, 216 142, 162 222 C132 266, 108 310, 90 356 L168 356 C192 296, 228 232, 274 172 C304 134, 332 100, 358 64 Z"
+                fill="url(#carbon-grain-pat)"
+                opacity="0.72"
+              />
+              <!-- Optical seam stroke echoing the authentic Xenith X gap -->
+              <path
+                d="M168 356 C192 296, 228 232, 274 172 C304 134, 332 100, 358 64"
+                stroke="#F5F3EE"
+                stroke-width="2.5"
+                stroke-opacity="0.85"
+              />
+              <!-- Four-point Zenith star registration mark (quoting Xenith's official logo) -->
+              <path
+                d="M332 140 L341 163 L364 172 L341 181 L332 204 L323 181 L300 172 L323 163 Z"
+                fill="#D94626"
+              />
+              <path
+                d="M332 154 L336.5 167.5 L350 172 L336.5 176.5 L332 190 L327.5 176.5 L314 172 L327.5 167.5 Z"
+                fill="#F5F3EE"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="sculpture-footer">
+          <span>PLATE 01 &mdash; XENITH ORBITAL RELIEF</span>
+          <span>KATHMANDU STUDIO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. EDITORIAL MANIFESTO & POSITIONING (Uncoated Carbon Paper Spread) -->
+    <section class="manifesto paper-dark" id="manifesto" aria-labelledby="manifesto-title">
+      <div class="manifesto-inner">
+        <div class="manifesto-label">
+          <span class="kicker-dark">01 / Position</span>
+          <span class="kicker-sub">Xenith Tech Pvt. Ltd.</span>
+        </div>
+        <div class="manifesto-body">
+          <h2 id="manifesto-title">
+            We engineer <span class="accent-blue-dark">operational software</span> built for the reality of daily business&mdash;dependable under volume, clear to maintain, and shaped around how teams actually work.
+          </h2>
+          <p class="manifesto-note">
+            Founded in Kathmandu in 2023, Xenith Tech works as both a bespoke engineering partner and an independent software maker. From custom enterprise backbones to our own commercial platforms, every system is architected for long-term clarity and measurable business outcomes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. CAPABILITIES: Numbered Horizontal Editorial Index (Expandable without JS) -->
+    <section class="capabilities" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="section-ledger-head">
+        <div class="ledger-head-left">
+          <span class="kicker">02 / Engineering Disciplines</span>
+          <h2 id="capabilities-title">CAPABILITIES</h2>
+        </div>
+        <p class="ledger-head-note">
+          Six core areas of engineering practice. Select any discipline to inspect architectural focus and deliverables.
+        </p>
+      </div>
+
+      <div class="band-stack" id="capability-accordion">
+        <details class="band-item" name="capabilities-group" open>
+          <summary class="band-row">
+            <span class="b-num">01</span>
+            <span class="b-title">Custom Software Engineering</span>
+            <span class="b-summary">Bespoke backends, domain APIs, and durable core applications.</span>
+            <span class="b-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="band-detail">
+            <div class="band-detail-inner">
+              <p>
+                When off-the-shelf tools force workarounds around critical rules, we design and build software specifically around your data model, permissions, audit trails, and external integrations.
+              </p>
+              <dl class="band-specs">
+                <div>
+                  <dt>Scope</dt>
+                  <dd>Core Backend Systems &middot; REST &amp; Event APIs &middot; Third-Party Integrations &middot; Legacy Modernization</dd>
+                </div>
+                <div>
+                  <dt>Built For</dt>
+                  <dd>Businesses replacing fragmented spreadsheets or outgrowing rigid SaaS tools</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </details>
+
+        <details class="band-item" name="capabilities-group">
+          <summary class="band-row">
+            <span class="b-num">02</span>
+            <span class="b-title">Enterprise, ERP &amp; CRM</span>
+            <span class="b-summary">Tailored operational backbones, multi-branch systems, and logistics platforms.</span>
+            <span class="b-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="band-detail">
+            <div class="band-detail-inner">
+              <p>
+                Unified internal platforms connecting inventory, billing, customer pipelines, branch operations, and executive reporting without forcing your organization into bloated generic modules.
+              </p>
+              <dl class="band-specs">
+                <div>
+                  <dt>Scope</dt>
+                  <dd>Custom ERP &amp; CRM &middot; Multi-Branch Operations &middot; Financial Reconciliation &middot; Role-Based Workflows</dd>
+                </div>
+                <div>
+                  <dt>Built For</dt>
+                  <dd>Distribution, logistics, retail networks, and service enterprises</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </details>
+
+        <details class="band-item" name="capabilities-group">
+          <summary class="band-row">
+            <span class="b-num">03</span>
+            <span class="b-title">AI &amp; Conversational Automation</span>
+            <span class="b-summary">Grounded conversational assistants, intelligent chatbots, and automated workflows.</span>
+            <span class="b-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="band-detail">
+            <div class="band-detail-inner">
+              <p>
+                Practical AI systems tied directly to live catalogs, order databases, and support queues—automating repetitive customer responses and internal triage with explicit human handoff and auditability.
+              </p>
+              <dl class="band-specs">
+                <div>
+                  <dt>Scope</dt>
+                  <dd>Conversational Commerce &middot; Support Automation &middot; Draft-Assisted Inbox &middot; Structured Extraction</dd>
+                </div>
+                <div>
+                  <dt>Built For</dt>
+                  <dd>High-volume commerce teams and operations handling repetitive messaging</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </details>
+
+        <details class="band-item" name="capabilities-group">
+          <summary class="band-row">
+            <span class="b-num">04</span>
+            <span class="b-title">Web &amp; Mobile Applications</span>
+            <span class="b-summary">Fast web platforms, customer portals, and cross-platform mobile apps.</span>
+            <span class="b-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="band-detail">
+            <div class="band-detail-inner">
+              <p>
+                Responsive web interfaces and native-grade Flutter mobile applications engineered for low-latency daily use—from field rider and customer booking apps to clean administrative consoles.
+              </p>
+              <dl class="band-specs">
+                <div>
+                  <dt>Scope</dt>
+                  <dd>Web Applications &middot; Client Portals &middot; Flutter iOS &amp; Android Apps &middot; Offline-Resilient Field Tools</dd>
+                </div>
+                <div>
+                  <dt>Built For</dt>
+                  <dd>Customer-facing digital products and mobile field workforces</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </details>
+
+        <details class="band-item" name="capabilities-group">
+          <summary class="band-row">
+            <span class="b-num">05</span>
+            <span class="b-title">Connected Systems &amp; IoT</span>
+            <span class="b-summary">Device telemetry pipelines, hardware integrations, and cloud monitoring.</span>
+            <span class="b-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="band-detail">
+            <div class="band-detail-inner">
+              <p>
+                Bridging physical infrastructure and operational software—ingesting barcode scanners, sensors, facility hardware, and location telemetry into reliable cloud dashboards and alerting rules.
+              </p>
+              <dl class="band-specs">
+                <div>
+                  <dt>Scope</dt>
+                  <dd>Telemetry Ingestion &middot; Hardware &amp; Scanner Bridges &middot; Facility Monitoring &middot; Real-Time Event Streams</dd>
+                </div>
+                <div>
+                  <dt>Built For</dt>
+                  <dd>Warehousing, security infrastructure, and connected physical operations</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </details>
+
+        <details class="band-item" name="capabilities-group">
+          <summary class="band-row">
+            <span class="b-num">06</span>
+            <span class="b-title">Digital Growth &amp; Transformation</span>
+            <span class="b-summary">End-to-end workflow digitization, technical SEO, and measurable market presence.</span>
+            <span class="b-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="band-detail">
+            <div class="band-detail-inner">
+              <p>
+                Aligning software infrastructure with commercial growth—modernizing manual business pipelines while pairing fast web architecture with clear analytics, conversion structure, and search visibility.
+              </p>
+              <dl class="band-specs">
+                <div>
+                  <dt>Scope</dt>
+                  <dd>Process Digitization &middot; Conversion-Ready Web Platforms &middot; Analytics Instrumentation &middot; Technical SEO</dd>
+                </div>
+                <div>
+                  <dt>Built For</dt>
+                  <dd>Established organizations modernizing customer acquisition and internal workflows</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 04. IN-HOUSE PRODUCTS: Oversized Editorial Posters -->
+    <section class="products" id="products" aria-labelledby="products-heading">
+      <div class="products-intro">
+        <span class="kicker">03 / Proprietary Platforms</span>
+        <h2 id="products-heading">Two software products engineered in-house by Xenith Tech.</h2>
+      </div>
+
+      <!-- POSTER 01: XENLOGIX (Screen-Printed Brand Blue Paper) -->
+      <article class="product-poster poster-blue" id="xenlogix" aria-labelledby="xenlogix-title">
+        <div class="pp-header">
+          <span>PLATFORM 01 &mdash; PROPRIETARY SOFTWARE</span>
+          <span>LOGISTICS &amp; COURIER MANAGEMENT</span>
+        </div>
+
+        <div class="pp-spread">
+          <div class="pp-copy">
+            <h3 id="xenlogix-title">XENLOGIX</h3>
+            <p class="pp-lead">
+              An end-to-end logistics and courier operations platform covering shipment tracking, hub sorting workflows, rider dispatch, client portals, and daily business reconciliation.
+            </p>
+            <p class="pp-subcopy">
+              Built for multi-branch courier networks that need every parcel, manifest, delivery attempt, and cash-on-delivery balance accounted for in real time.
+            </p>
+
+            <div class="pp-stage-nav" role="tablist" aria-label="XenLogix workflow stages">
+              <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-xlx-stage="0">01 Intake</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-xlx-stage="1">02 Hub Sort</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-xlx-stage="2">03 Dispatch</button>
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-xlx-stage="3">04 Settlement</button>
+            </div>
+
+            <div class="pp-cta-row">
+              <a href="#contact" class="btn btn-on-blue" data-inquiry-topic="XenLogix Platform Demo">Request XenLogix Walkthrough</a>
+            </div>
+          </div>
+
+          <!-- Editorial Architectural Logistics Schematic (Illustrative) -->
+          <div class="pp-artwork">
+            <div class="blueprint-plate">
+              <div class="plate-head">
+                <span>OPERATIONAL ROUTE SCHEMATIC</span>
+                <span class="plate-tag">ILLUSTRATIVE WORKFLOW</span>
+              </div>
+
+              <svg class="xlx-schematic-svg" viewBox="0 0 460 210" fill="none" role="img" aria-label="Illustrative XenLogix shipment flow from intake through hub sorting, dispatch, and settlement">
+                <!-- Background grid lines -->
+                <line x1="20" y1="54" x2="440" y2="54" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="3 4"/>
+                <line x1="20" y1="156" x2="440" y2="156" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="3 4"/>
+                <!-- Main spine -->
+                <line x1="58" y1="105" x2="402" y2="105" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5"/>
+                <line class="xlx-progress-line" id="xlx-progress-line" x1="58" y1="105" x2="58" y2="105" stroke="#FFFFFF" stroke-width="3"/>
+
+                <!-- Branch route arc (hub-to-hub) -->
+                <path d="M172 105 C210 52, 250 52, 288 105" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 3"/>
+                <text x="230" y="45" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.72" font-family="Lato, sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">BRANCH MANIFEST</text>
+
+                <!-- Node 0: Intake -->
+                <g class="xlx-node is-active" data-node="0">
+                  <circle cx="58" cy="105" r="18" fill="#1A7DD7" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle cx="58" cy="105" r="5" fill="#FFFFFF"/>
+                  <text x="58" y="144" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="10" font-weight="900" letter-spacing="1.2">01 INTAKE</text>
+                  <text x="58" y="172" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.75" font-family="Lato, sans-serif" font-size="9">AWB &amp; Label</text>
+                </g>
+
+                <!-- Node 1: Hub Sort -->
+                <g class="xlx-node" data-node="1">
+                  <circle cx="172" cy="105" r="18" fill="#1A7DD7" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+                  <circle cx="172" cy="105" r="4" fill="#FFFFFF" fill-opacity="0.75"/>
+                  <text x="172" y="144" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="10" font-weight="900" letter-spacing="1.2">02 HUB SORT</text>
+                  <text x="172" y="172" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.75" font-family="Lato, sans-serif" font-size="9">Bag &amp; Route</text>
+                </g>
+
+                <!-- Node 2: Dispatch -->
+                <g class="xlx-node" data-node="2">
+                  <circle cx="288" cy="105" r="18" fill="#1A7DD7" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+                  <circle cx="288" cy="105" r="4" fill="#FFFFFF" fill-opacity="0.75"/>
+                  <text x="288" y="144" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="10" font-weight="900" letter-spacing="1.2">03 DISPATCH</text>
+                  <text x="288" y="172" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.75" font-family="Lato, sans-serif" font-size="9">Rider Runsheet</text>
+                </g>
+
+                <!-- Node 3: Settlement -->
+                <g class="xlx-node" data-node="3">
+                  <circle cx="402" cy="105" r="18" fill="#1A7DD7" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+                  <circle cx="402" cy="105" r="4" fill="#FFFFFF" fill-opacity="0.75"/>
+                  <text x="402" y="144" text-anchor="middle" fill="#FFFFFF" font-family="Lato, sans-serif" font-size="10" font-weight="900" letter-spacing="1.2">04 SETTLE</text>
+                  <text x="402" y="172" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.75" font-family="Lato, sans-serif" font-size="9">POD &amp; COD</text>
+                </g>
+              </svg>
+
+              <div class="plate-readout" id="xlx-readout" aria-live="polite">
+                <div class="readout-meta">
+                  <span class="readout-code" id="xlx-code">STAGE 01 // SHIPMENT INTAKE</span>
+                  <span class="readout-module" id="xlx-module">Client Portal &amp; Barcode Generation</span>
+                </div>
+                <p id="xlx-desc">
+                  Merchants book pickups through their portal or API; XenLogix generates trackable airway bills, calculates zone tariffs, and logs initial custody.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pp-ticker" aria-label="XenLogix key capabilities">
+          <span>SHIPMENT TRACKING</span>
+          <span class="ticker-x" aria-hidden="true">&times;</span>
+          <span>HUB WORKFLOWS</span>
+          <span class="ticker-x" aria-hidden="true">&times;</span>
+          <span>DELIVERY DISPATCH</span>
+          <span class="ticker-x" aria-hidden="true">&times;</span>
+          <span>CLIENT PORTALS</span>
+          <span class="ticker-x" aria-hidden="true">&times;</span>
+          <span>COD SETTLEMENT</span>
+        </div>
+      </article>
+
+      <!-- POSTER 02: XENSHOP (Uncoated Carbon Paper + Printed Vermilion) -->
+      <article class="product-poster poster-carbon paper-dark" id="xenshop" aria-labelledby="xenshop-title">
+        <div class="pp-header">
+          <span>PLATFORM 02 &mdash; PROPRIETARY SOFTWARE</span>
+          <span class="accent-vermilion-dark">AI CONVERSATIONAL COMMERCE</span>
+        </div>
+
+        <div class="pp-spread">
+          <div class="pp-copy">
+            <h3 id="xenshop-title">XENSHOP</h3>
+            <p class="pp-lead">
+              An AI-powered conversational commerce platform that guides social messaging inquiries from product discovery and delivery verification through automated checkout—with instant human handoff.
+            </p>
+            <p class="pp-subcopy">
+              Engineered for high-volume merchants selling over Instagram and messaging channels who want fast, accurate replies grounded in real catalog data while keeping staff firmly in control.
+            </p>
+
+            <div class="pp-stage-nav" role="tablist" aria-label="XenShop conversation stages">
+              <button type="button" class="stage-tab stage-tab-dark is-active" role="tab" aria-selected="true" data-xsh-stage="0">01 Discovery</button>
+              <button type="button" class="stage-tab stage-tab-dark" role="tab" aria-selected="false" data-xsh-stage="1">02 Delivery Info</button>
+              <button type="button" class="stage-tab stage-tab-dark" role="tab" aria-selected="false" data-xsh-stage="2">03 Checkout</button>
+              <button type="button" class="stage-tab stage-tab-dark" role="tab" aria-selected="false" data-xsh-stage="3">04 Handoff</button>
+            </div>
+
+            <div class="pp-cta-row">
+              <a href="#contact" class="btn btn-vermilion" data-inquiry-topic="XenShop Platform Demo">Request XenShop Walkthrough</a>
+            </div>
+          </div>
+
+          <!-- Editorial Annotated Conversation Script (Illustrative) -->
+          <div class="pp-artwork">
+            <div class="script-plate">
+              <div class="plate-head plate-head-dark">
+                <span>CONVERSATION ENGINE TRANSCRIPT</span>
+                <span class="plate-tag plate-tag-vermilion">ILLUSTRATIVE FLOW</span>
+              </div>
+
+              <div class="script-entries" id="xsh-transcript" aria-live="polite">
+                <div class="script-line is-highlighted" data-xsh-line="0">
+                  <div class="script-speaker">
+                    <span class="speaker-tag">CUSTOMER</span>
+                    <span class="speaker-step">01 / DISCOVERY</span>
+                  </div>
+                  <p>“Do you have the canvas messenger bag in olive? And can it reach Lalitpur by tomorrow?”</p>
+                </div>
+
+                <div class="script-line" data-xsh-line="1">
+                  <div class="script-speaker">
+                    <span class="speaker-tag tag-ai">XENSHOP AI</span>
+                    <span class="speaker-step">02 / CATALOG + DELIVERY</span>
+                  </div>
+                  <p>Checks live catalog availability &amp; zone delivery rules: confirms Olive in stock, quotes next-day Lalitpur delivery fee, and shares concise product details.</p>
+                </div>
+
+                <div class="script-line" data-xsh-line="2">
+                  <div class="script-speaker">
+                    <span class="speaker-tag tag-ai">AUTOMATED CHECKOUT</span>
+                    <span class="speaker-step">03 / ORDER CAPTURE</span>
+                  </div>
+                  <p>Captures confirmed quantity, delivery address, and phone number into a structured order draft ready for fulfillment without manual re-typing.</p>
+                </div>
+
+                <div class="script-line" data-xsh-line="3">
+                  <div class="script-speaker">
+                    <span class="speaker-tag tag-staff">STAFF HANDOFF</span>
+                    <span class="speaker-step">04 / HUMAN CONTROL</span>
+                  </div>
+                  <p>When a customer asks for bulk pricing or custom packaging, XenShop pauses automated replies, preserves full context, and routes a draft to the team inbox.</p>
+                </div>
+              </div>
+
+              <div class="script-footer" id="xsh-status-bar">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="xsh-status-text">Active focus: Catalog-grounded product inquiry &amp; intent recognition</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pp-ticker pp-ticker-dark" aria-label="XenShop key capabilities">
+          <span>PRODUCT DISCOVERY</span>
+          <span class="accent-vermilion-dark" aria-hidden="true">&times;</span>
+          <span>DELIVERY VERIFICATION</span>
+          <span class="accent-vermilion-dark" aria-hidden="true">&times;</span>
+          <span>AUTOMATED CHECKOUT</span>
+          <span class="accent-vermilion-dark" aria-hidden="true">&times;</span>
+          <span>STAFF-APPROVED DRAFTS</span>
+          <span class="accent-vermilion-dark" aria-hidden="true">&times;</span>
+          <span>HUMAN HANDOFF</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- 05. ENGINEERING PRACTICE, DELIVERY LIFECYCLE & TECHNOLOGY LEDGER -->
+    <section class="practice" id="practice" aria-labelledby="practice-title">
+      <div class="practice-top">
+        <div class="practice-intro">
+          <span class="kicker">04 / Engineering Philosophy &amp; Delivery</span>
+          <h2 id="practice-title">Sound architecture before code. Clarity through production.</h2>
+          <p class="practice-lead">
+            Durable software starts by understanding the business problem in full detail—where bottlenecks occur, which operational rules cannot fail, and which technologies will remain economical to maintain years after launch.
+          </p>
+
+          <dl class="principles-grid">
+            <div class="principle-cell">
+              <dt>Problem-First Discovery</dt>
+              <dd>We map real operational workflows and edge cases before prescribing architecture or tools.</dd>
+            </div>
+            <div class="principle-cell">
+              <dt>Maintainability</dt>
+              <dd>Clean domain boundaries, explicit schemas, and readable codebases your organization can evolve safely.</dd>
+            </div>
+            <div class="principle-cell">
+              <dt>Scalability</dt>
+              <dd>Data models and service layers designed to absorb growing transaction volume without costly rewrites.</dd>
+            </div>
+            <div class="principle-cell">
+              <dt>Security &amp; Reliability</dt>
+              <dd>Role-based access, server-verified state transitions, audit logs, and predictable failure recovery.</dd>
+            </div>
+            <div class="principle-cell">
+              <dt>Practical Automation</dt>
+              <dd>Automated testing, repeatable deployments, and workflow automation that eliminate manual drudgery.</dd>
+            </div>
+            <div class="principle-cell">
+              <dt>Continuous Improvement</dt>
+              <dd>Post-launch observability and iterative refinement driven by real usage rather than guesswork.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Delivery Approach Ledger (Not a 5-card grid) -->
+        <aside class="delivery-ledger" aria-labelledby="delivery-title">
+          <div class="delivery-head">
+            <span class="kicker">Project Lifecycle</span>
+            <h3 id="delivery-title">How work moves from brief to production</h3>
+          </div>
+          <ol class="delivery-list">
+            <li>
+              <span class="step-roman">I</span>
+              <div>
+                <h4>Operational Mapping &amp; Scope</h4>
+                <p>Stakeholder workshops, workflow audit, system boundaries, and a clear technical specification.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-roman">II</span>
+              <div>
+                <h4>Architecture &amp; Iterative Build</h4>
+                <p>Short engineering milestones with working software reviewed against actual business scenarios.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-roman">III</span>
+              <div>
+                <h4>Hardening, Migration &amp; Rollout</h4>
+                <p>Data validation, security checks, containerized deployment, and team onboarding.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-roman">IV</span>
+              <div>
+                <h4>Operations &amp; Long-Term Evolution</h4>
+                <p>Monitoring, performance tuning, and structured feature iterations as your operations expand.</p>
+              </div>
+            </li>
+          </ol>
+        </aside>
+      </div>
+
+      <!-- Technology Capabilities Ledger -->
+      <div class="tech-ledger" id="tech-ledger" aria-labelledby="tech-title">
+        <div class="tech-ledger-head">
+          <div>
+            <span class="kicker">05 / Technology Capabilities</span>
+            <h3 id="tech-title">We select technologies according to the problem.</h3>
+          </div>
+          <p>
+            Rather than forcing every client onto a single fashionable framework, we match proven runtimes, languages, and databases to each system’s reliability, team, and performance requirements.
+          </p>
+        </div>
+
+        <div class="tech-rows">
+          <div class="tech-row">
+            <span class="tech-layer">Backend &amp; Core Systems</span>
+            <span class="tech-tokens">
+              <span>.NET</span>
+              <span>C#</span>
+              <span>Go</span>
+              <span>Node.js</span>
+              <span>Rust</span>
+            </span>
+            <span class="tech-rationale">Enterprise APIs, concurrent services, and performance-critical processing.</span>
+          </div>
+
+          <div class="tech-row">
+            <span class="tech-layer">Web &amp; Mobile Interfaces</span>
+            <span class="tech-tokens">
+              <span>TypeScript</span>
+              <span>React</span>
+              <span>Svelte</span>
+              <span>Flutter</span>
+            </span>
+            <span class="tech-rationale">Fast browser portals, responsive editorial web apps, and native-grade mobile clients.</span>
+          </div>
+
+          <div class="tech-row">
+            <span class="tech-layer">Data &amp; Persistence</span>
+            <span class="tech-tokens">
+              <span>PostgreSQL</span>
+              <span>SQL Server</span>
+            </span>
+            <span class="tech-rationale">Transactional integrity, auditable ledgers, and structured operational reporting.</span>
+          </div>
+
+          <div class="tech-row">
+            <span class="tech-layer">Infrastructure &amp; Runtime</span>
+            <span class="tech-tokens">
+              <span>Docker</span>
+              <span>Linux</span>
+            </span>
+            <span class="tech-rationale">Reproducible deployments, isolated environments, and dependable server operations.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. ABOUT XENITH TECH & PROJECT INQUIRY (Warm Stone Cotton Paper Spread) -->
+    <section class="studio-contact" id="about" aria-labelledby="contact-title">
+      <div class="studio-contact-grid" id="contact">
+        <!-- Left Column: About Xenith Tech + Verified Contact Directory -->
+        <div class="studio-about">
+          <span class="kicker">06 / Studio &amp; Inquiry</span>
+          <h2 id="contact-title">LET’S BUILD SOMETHING SUBSTANTIAL.</h2>
+
+          <p class="about-copy">
+            <strong>Xenith Tech Pvt. Ltd.</strong> is an independent software engineering company founded in 2023 in Kathmandu, Nepal. We build bespoke operational systems for growing enterprises alongside our own software products—combining engineering rigor, practical product design, and direct accountability from first architecture review to production.
+          </p>
+
+          <div class="contact-directory" aria-label="Verified company contact details">
+            <div class="dir-row">
+              <span class="dir-label">Studio</span>
+              <span class="dir-value">Mid Baneshwor, Kathmandu &ndash; 10, Bagmati, Nepal</span>
+            </div>
+            <div class="dir-row">
+              <span class="dir-label">Email</span>
+              <a class="dir-value dir-link" href="mailto:info@xenith.com.np">info@xenith.com.np</a>
+            </div>
+            <div class="dir-row">
+              <span class="dir-label">Phone</span>
+              <a class="dir-value dir-link" href="tel:+9779761647593">+977 9761647593</a>
+            </div>
+            <div class="dir-row">
+              <span class="dir-label">Web</span>
+              <span class="dir-value">xenith.com.np &middot; Est. 2023</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Project Inquiry Form (Booxall transparent paper-field treatment) -->
+        <div class="inquiry-panel">
+          <div class="inquiry-head">
+            <h3>Start a Project Inquiry</h3>
+            <p>Share what you are building or improving. Every brief is reviewed directly by our engineering team.</p>
+          </div>
+
+          <form class="inquiry-form" id="inquiry-form" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="inq-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="inq-name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  placeholder="Your name"
+                  aria-describedby="inq-name-error"
+                >
+                <span class="field-error" id="inq-name-error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="inq-email">Work Email <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="inq-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  placeholder="you@company.com"
+                  aria-describedby="inq-email-error"
+                >
+                <span class="field-error" id="inq-email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="inq-org">Company / Organization</label>
+                <input
+                  type="text"
+                  id="inq-org"
+                  name="organization"
+                  autocomplete="organization"
+                  placeholder="Optional"
+                >
+              </div>
+
+              <div class="field">
+                <label for="inq-topic">Area of Focus <span class="req" aria-hidden="true">*</span></label>
+                <select id="inq-topic" name="topic" required aria-describedby="inq-topic-error">
+                  <option value="">Select a discipline or platform</option>
+                  <option value="Custom Software Engineering">Custom Software Engineering</option>
+                  <option value="Enterprise, ERP & CRM">Enterprise, ERP &amp; CRM</option>
+                  <option value="AI & Conversational Automation">AI &amp; Conversational Automation</option>
+                  <option value="Web & Mobile Applications">Web &amp; Mobile Applications</option>
+                  <option value="Connected Systems & IoT">Connected Systems &amp; IoT</option>
+                  <option value="Digital Growth & Transformation">Digital Growth &amp; Transformation</option>
+                  <option value="XenLogix Platform Demo">XenLogix Platform Demo</option>
+                  <option value="XenShop Platform Demo">XenShop Platform Demo</option>
+                </select>
+                <span class="field-error" id="inq-topic-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="inq-brief">Project Brief <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="inq-brief"
+                name="brief"
+                rows="4"
+                required
+                placeholder="Outline the operational problem, goals, or timeline you have in mind..."
+                aria-describedby="inq-brief-error"
+              ></textarea>
+              <span class="field-error" id="inq-brief-error" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-ink">Prepare Inquiry Brief</button>
+              <p class="form-disclosure">
+                Client-side preview mode: no submission server is attached yet. Validating prepares your inquiry for direct email dispatch to <strong>info@xenith.com.np</strong>.
+              </p>
+            </div>
+
+            <!-- Accessible live confirmation panel (clearly distinguished from backend submission) -->
+            <div class="inquiry-preview" id="inquiry-preview" role="status" aria-live="polite" hidden>
+              <div class="preview-header">
+                <span class="preview-badge">BRIEF VALIDATED &mdash; NOT YET SENT</span>
+                <button type="button" class="preview-reset" id="preview-reset">Edit brief</button>
+              </div>
+              <p class="preview-note">
+                This static site validates your brief locally without a backend server. Send it directly via your email client or copy the formatted brief below:
+              </p>
+              <pre class="preview-summary" id="preview-summary"></pre>
+              <div class="preview-actions">
+                <a href="mailto:info@xenith.com.np" class="btn btn-blue" id="preview-mailto">Open in Email Client</a>
+                <button type="button" class="btn btn-paper" id="preview-copy">Copy Brief</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- 07. COLOPHON FOOTER -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Xenith Tech Pvt. Ltd. — Back to top">
+          <img
+            src="assets/xenith-logo.png"
+            alt="Xenith Tech"
+            width="106"
+            height="31"
+            class="brand-logo"
+            decoding="async"
+          >
+        </a>
+        <p class="footer-tagline">
+          Software engineering studio &amp; proprietary platform builder.<br>
+          Mid Baneshwor, Kathmandu &ndash; 10, Nepal.
+        </p>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <span class="footer-heading">Navigation</span>
+          <a href="#manifesto">Positioning</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#products">Products</a>
+          <a href="#practice">Engineering Practice</a>
+          <a href="#contact">Project Inquiry</a>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-heading">Platforms</span>
+          <a href="#xenlogix">XenLogix</a>
+          <a href="#xenshop">XenShop</a>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-heading">Connect</span>
+          <a href="mailto:info@xenith.com.np">info@xenith.com.np</a>
+          <a href="tel:+9779761647593">+977 9761647593</a>
+          <a href="https://linkedin.com/company/xenith-tech" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://facebook.com/xenith-tech" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://x.com/xenith_tech_np" target="_blank" rel="noopener noreferrer">X (@xenith_tech_np)</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Xenith Tech Pvt. Ltd. All rights reserved.</span>
+      <span>Kathmandu, Nepal &middot; Est. 2023 &middot; xenith.com.np</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
